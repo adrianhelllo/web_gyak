@@ -1,0 +1,124 @@
+@font-face {
+    font-family: "Minecraft";
+    src: url(fontok/MinecraftRegular-Bmg3.otf);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    padding: 2rem;
+    background-image: url(kepek/overworld/dirt.png);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style-type: none;
+}
+
+main {
+    display: grid;
+    margin: auto;
+    max-width: 1200px;
+    grid-template-areas:"h h h" 
+                        "as n n"
+                        " as ar ar"
+                        "f f f";
+    grid-template-columns: 1fr 5fr;
+    gap: 1rem;
+}
+
+main > * {
+    background-color: rgba(255, 255, 255, 0.65);
+    border: 5px solid black;
+}
+
+header {
+    grid-area: h;
+    max-width: 500px;
+    margin: auto;
+    border: none;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+nav {
+    grid-area: n;
+    font-family: "Minecraft";
+    background-color: green;
+    border: 5px solid black;
+}
+
+nav ul li {
+    display: inline-block;
+    padding: 1rem 2rem;
+}
+
+nav ul li:has(a.active) {
+    background-color: darkgreen;
+}
+
+nav ul li a {
+    color: white;
+}
+
+aside {
+    grid-area: as;
+    padding: 1rem;
+}
+
+aside ul li {
+    display: inline-block;
+    padding: 0.5rem;
+    background-color: grey;
+    margin: 0.25rem;
+}
+
+article {
+    grid-area: ar;
+    padding: 1rem;
+}
+
+footer {
+    text-align: center;
+    padding: 0.5rem;
+    grid-area: f;
+}
+
+.text {
+    margin-bottom: 2.5rem;
+}
+
+.text :is(h1, h2, h3, h4, h5, h6) {
+    margin: 1rem 0;
+}
+
+.text #overworld_grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 1rem;
+}
+
+.text #overworld_grid .overworld_grid_item {
+    background-color: green;
+    padding: 0.25rem;
+    border: 2px solid black;
+    color: white;
+    font-family: "Minecraft";
+    text-align: center;
+    word-break: break-all;
+}
+
+.text #overworld_grid .overworld_grid_item img {
+    width: 100%;
+}
